@@ -1,0 +1,3 @@
+This is my first GitHub test with Git + VS Code.
+adding a new functiongit add .
+
