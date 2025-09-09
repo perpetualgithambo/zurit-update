@@ -1,0 +1,175 @@
+[33mca4deaa[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mtest-branch[m[33m, [m[1;31morigin/test-branch[m[33m)[m Update file on test-branch
+[33mb5bef4b[m[33m ([m[1;32mmaster[m[33m)[m Add notes.txt
+[33m44ac003[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m added admin middleware, fixed some bugs
+[33md1cc5f2[m mmf updates
+[33mf7b488d[m deploy files
+[33m04f365f[m added next steps questionnaire
+[33mceee83f[m fixed typo
+[33md758848[m updated stock prices
+[33mb43625d[m fixed select form on blogs
+[33m3c0c3d1[m updated mmf and stocks
+[33ma269c77[m no change
+[33m0d37179[m put the original book price
+[33m927926d[m modified sidebar padding
+[33ma3e2ecd[m deploy files
+[33m855d1c3[m finalised the forms
+[33ma2b81e1[m forms autoclose on submit
+[33mb86d62c[m changed email details
+[33m31c1c89[m checking out
+[33m8b38758[m finishing touches on error handling for mobile phone number, sending emails and updates on the website
+[33m1a0b928[m merge with mpesa
+[33mc886e07[m added more team members
+[33m9974be0[m[33m ([m[1;31morigin/mpesa[m[33m)[m changed book price
+[33md1c0648[m updated the calendar
+[33madd7376[m added other tools to the dropdown
+[33macb0c4f[m added updated photos
+[33m306cbbc[m finalized prosperity forms
+[33m9b1254c[m added 4 prosperity forms
+[33m0a25303[m finalize mpesa
+[33mfaa784d[m handle incorrect phone number
+[33m085383c[m user feedback works
+[33m915bdea[m mpesa works with chatpesa
+[33m5e8d2b2[m checking out
+[33m6010e28[m implemented use of cookies
+[33m7ca979d[m buy book works with callback
+[33m94615b6[m factory settings
+[33m06aa12c[m polling works
+[33mfab9092[m works
+[33me5a4dc7[m checking out
+[33mcb38ca2[m deploy files
+[33m5a902e8[m added suggested changes
+[33mfbe845c[m added callback but not working
+[33mbe37732[m book modal autopopulates if user is logged in
+[33md782f94[m few word changes
+[33mb5bea89[m made modifications to the hero section
+[33mb2c5794[m deploy files
+[33m4e41403[m added chatpesa to zuriscore
+[33m46c033f[m added other to reits
+[33m71ffa83[m added interest to the insurance policies
+[33m2211402[m added insurance policies
+[33me7c0f40[m updated reits
+[33m9d606b4[m updated the calendar
+[33m9fb4d0d[m edited the markets
+[33mbdd39f3[m deploy files
+[33meb9d697[m finished edit stocks and real estate
+[33m3963edd[m displayed shares and reits
+[33m78b89b4[m chatpesa stk push works
+[33mdbe9716[m added stocks form
+[33m2a4bfd8[m added reits form
+[33m88d92cc[m made investment contribution add from recurrence rule
+[33md27c131[m added chatpesa class
+[33m9564f7d[m modified the investments tables
+[33m72dbe5f[m edited the testimonials controller
+[33mcbc0e29[m added real estate succesfully
+[33m1cc1e1a[m added real estate and shares forms
+[33mb71d43c[m updated the calendar
+[33m72c1773[m added the goal reminder mail
+[33m62cd852[m deploy files
+[33m3b2a793[m user can make commitments to when adding mmfs
+[33m5044b08[m made assets investments
+[33mece9d6b[m added monthly commitment
+[33m434121b[m added options for commitment on goals
+[33mdfc0dcd[m modified google analytics code
+[33m4b92ff1[m added google analytics
+[33m3fdc1cb[m improved the select options
+[33m4c83fa8[m finalized the feedback form
+[33m16d29e2[m added safety features
+[33m3e2dd66[m automatic debt contribution
+[33m8e0caeb[m added the option to commit to a debt payment when adding one
+[33m38b60fe[m made the ux better for the user on small screens
+[33m6a91cd5[m deploy files
+[33mdefda96[m autocalculate the due date when adding a debt
+[33m2b2c76d[m added a graph to see the previous 6 months summary
+[33m416371c[m added miscrosoft clarity code
+[33m08b8584[m made mpesa read from config
+[33m1686b90[m Merge branch 'master' into mpesa
+[33m3dc98a3[m did some finishing touches on the tools
+[33mf2b9435[m fixed investments returns
+[33m400a0fb[m fixed the budget summary
+[33m7b02456[m modified the contribute logic
+[33m2876948[m deploy files
+[33m919dee9[m fixed the debt manager and added delete to investments
+[33mc854f89[m added manifest.json to app.nlade
+[33mf63d629[m modified manifest
+[33m9d3ae95[m added the service worker
+[33m2105bd9[m added manifest file
+[33ma81c252[m added terms and conditions
+[33m206fd2f[m changed zuriscore to read from config
+[33m3dc7bee[m deploy files
+[33m115509f[m Merge branch 'zuriscore'
+[33md298c3b[m[33m ([m[1;31morigin/zuriscore[m[33m)[m small change
+[33m5468bfc[m deploy files
+[33m22ab0c9[m Merge branch 'zuriscore'
+[33mc9137be[m small change
+[33m65662d8[m Merge branch 'zuriscore'
+[33mcd8a031[m added random callback route
+[33m14be97d[m integrated mpesa with the books
+[33m03644f6[m cleaned the code
+[33m860bfdc[m mpesa works with checking for successful payment
+[33mbc73c9b[m mpesa workflow works but no checking of the transaction
+[33m829bdf7[m mpesa sandbox simulation works
+[33mfff865e[m added links to calendar events
+[33m7d3d40d[m added calendar to homepage
+[33m85aa85c[m added the new calculator
+[33m242c747[m checking out
+[33m6860033[m user can check previous budgets
+[33m33e908d[m fixed typos and links
+[33m4046dbf[m fixed the contact us card
+[33md73a362[m deploy files
+[33m6646443[m fixed links, added socials, fixed typos, improved navbar
+[33m623a609[m changed the workflow
+[33md0ed347[m deploy files
+[33m87c158a[m added book mailer link
+[33mb5d5427[m removed alvin from team
+[33m9a6d47a[m added deploy files
+[33md3acedb[m added money quiz
+[33m5cdad07[m removed absolute path when storing images
+[33m1f64db5[m changed teh name of the recurring command
+[33mf1939b4[m added deployment files
+[33m39c13b8[m fixed blogs images
+[33m4f0e6b2[m edited the worflow
+[33m1dbf8eb[m added build files
+[33m12f8d60[m edited the deploy workflow
+[33m7bdce1b[m edited the deploy workflow
+[33m8dfa311[m add all profiles on about us
+[33m467e2b4[m renamed join us to login and removed people from about us our team
+[33mfd71316[m fixed the testimonial image fully
+[33mf5c3031[m fixed images for testimonials
+[33m45b14a1[m Merge branch 'recurrent-feature'
+[33m6e9c32d[m added the new e-book
+[33m98bcdd0[m edited website information
+[33m32c45b7[m things show well
+[33mf738f2d[m recurrence works well
+[33m01d0264[m edit works on frontend
+[33me7d6d33[m recurrent works backend
+[33m9d1b194[m fixed typos on the website
+[33mbf503ed[m changed the description
+[33m01fbcfe[m small change on the duration of the prosperity masterclass
+[33mb8fdaea[m edited the transcend book
+[33me0b96b7[m modified the trainings page
+[33m0323b5b[m implemented edit and delete for events and blogs
+[33m083cb74[m[33m ([m[1;31morigin/recurrent-feature[m[33m)[m implemented recurrent feature for monthly transactions
+[33m2aee4e7[m fixed type and registration link
+[33m468a60a[m added format currency to the budget bar chart
+[33m3117e86[m Merge pull request #2 from FarajaOmbeni/calculators
+[33m853bb33[m[33m ([m[1;31morigin/calculators[m[33m)[m all calculators work well
+[33m49cc945[m calculators work with accordion
+[33mf1685b5[m edited the book and current amount
+[33mc229749[m updated the books on the website
+[33m1e51152[m fixed images for events
+[33m1a894a2[m Merge pull request #1 from FarajaOmbeni/events
+[33mabd5ee3[m[33m ([m[1;31morigin/events[m[33m)[m events are visible on the homepage
+[33mc466713[m removed zuriscore from master branch
+[33m0f33d6d[m zuriscore works well but no payment so far
+[33m9f08c58[m zurscore implementation works
+[33ma3ce71a[m changed to absolute path when storing blog image
+[33m5faef4f[m changed the public folder settings in config/filesystems.php
+[33mf4f8311[m fixed the images and the blog width on small screens
+[33m496da84[m modified the image source for the blogs
+[33m7095b32[m removed ckeditor packages
+[33mccd64dc[m used quil editor instead of ckeditor
+[33m321a5b9[m included the key in frontend
+[33m3b37ef8[m added console log license key
+[33me7902e5[m removed format painter from ckeditor
+[33m86bdcc2[m removed image plugin
+[33m519
